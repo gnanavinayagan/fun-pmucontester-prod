@@ -1,0 +1,168 @@
+<svg width="1200" height="900" xmlns="http://www.w3.org/2000/svg">
+  <!-- Window Background -->
+  <rect x="0" y="0" width="1200" height="900" fill="#F0F0F0"/>
+
+  <!-- Title Bar -->
+  <rect x="0" y="0" width="1200" height="30" fill="#E8F4F8"/>
+  <text x="10" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#333">PMU Connection Tester - C:\Program Files\PMU Connection Tester\openPDCTestStream.PmuConnection</text>
+
+  <!-- Menu Bar -->
+  <rect x="0" y="30" width="1200" height="25" fill="#FFFFFF"/>
+  <text x="10" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">File</text>
+  <text x="50" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">Help</text>
+
+  <!-- Panel 1: Connection Parameters (Top Left - 40%) -->
+  <rect x="10" y="65" width="470" height="280" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="1" rx="4"/>
+  <rect x="10" y="65" width="470" height="30" fill="#E8F4F8" rx="4"/>
+  <text x="20" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#333">Connection Parameters</text>
+  <text x="460" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">▼</text>
+
+  <!-- TCP/UDP Tabs -->
+  <rect x="20" y="105" width="60" height="25" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2"/>
+  <text x="35" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">Tcp</text>
+  <rect x="80" y="105" width="60" height="25" fill="#F9F9F9" stroke="#CCC" stroke-width="1"/>
+  <text x="95" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Udp</text>
+
+  <!-- Connection Fields -->
+  <text x="20" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Local Port:</text>
+  <rect x="20" y="155" width="200" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="30" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">8800</text>
+
+  <text x="20" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Host IP (PMU):</text>
+  <rect x="20" y="200" width="200" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="30" y="217" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">127.0.0.1</text>
+
+  <text x="20" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Remote Port (PMU):</text>
+  <rect x="20" y="245" width="200" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="30" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">5000</text>
+
+  <text x="20" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Protocol:</text>
+  <rect x="20" y="290" width="430" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="30" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">IEEE C37.118.2-2011</text>
+
+  <!-- Connect/Disconnect Buttons -->
+  <rect x="20" y="325" width="100" height="30" fill="#5CB85C" stroke="#4CAE4C" stroke-width="1" rx="4"/>
+  <text x="40" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Connect</text>
+
+  <rect x="130" y="325" width="110" height="30" fill="#D9534F" stroke="#C9302C" stroke-width="1" rx="4"/>
+  <text x="140" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Disconnect</text>
+
+  <!-- Panel 2: Protocol Configuration (Top Right - 60%) -->
+  <rect x="490" y="65" width="700" height="280" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="1" rx="4"/>
+  <rect x="490" y="65" width="700" height="30" fill="#E8F4F8" rx="4"/>
+  <text x="500" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#333">Protocol</text>
+
+  <text x="500" y="115" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666">Default System IP Stack: IPv6</text>
+
+  <text x="500" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Device ID Code:</text>
+  <rect x="500" y="150" width="100" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="530" y="167" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">235</text>
+
+  <!-- Request Configuration Button -->
+  <rect x="500" y="190" width="670" height="45" fill="#4A90E2" stroke="#357ABD" stroke-width="1" rx="4"/>
+  <text x="680" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Request Configuration Frame</text>
+
+  <!-- Turn ON/OFF Data Buttons -->
+  <rect x="500" y="250" width="320" height="45" fill="#5CB85C" stroke="#4CAE4C" stroke-width="1" rx="4"/>
+  <text x="570" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Turn ON Data</text>
+
+  <rect x="830" y="250" width="340" height="45" fill="#D9534F" stroke="#C9302C" stroke-width="1" rx="4"/>
+  <text x="900" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Turn OFF Data</text>
+
+  <!-- Panel 3: PMU Configuration (Left - 25%) -->
+  <rect x="10" y="355" width="290" height="420" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="1" rx="4"/>
+  <rect x="10" y="355" width="290" height="30" fill="#E8F4F8" rx="4"/>
+  <text x="20" y="375" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#333">PMU Configuration</text>
+
+  <!-- PMU Name Dropdown -->
+  <text x="20" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">PMU Name:</text>
+  <rect x="20" y="410" width="260" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="30" y="427" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">SHELBY</text>
+
+  <!-- Phasor Selection -->
+  <text x="20" y="455" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Select Phasor:</text>
+  <rect x="20" y="460" width="260" height="25" fill="#FFFFFF" stroke="#999" stroke-width="1" rx="3"/>
+  <text x="30" y="477" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">V: 500 kV Bus 1</text>
+
+  <!-- STAT Data Box -->
+  <rect x="20" y="500" width="260" height="260" fill="#E8F4F8" stroke="#D0E4EA" stroke-width="1" rx="4"/>
+  <text x="30" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#333">PMU Status &amp; Config</text>
+
+  <text x="30" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">PMU Name: SHELBY</text>
+  <text x="30" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">PMU ID: 2</text>
+
+  <text x="30" y="585" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">Data Valid: ✓</text>
+  <text x="30" y="600" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">PMU Sync: ✓</text>
+  <text x="30" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">PMU Error: ✗</text>
+  <text x="30" y="630" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">Time Quality: Good</text>
+
+  <text x="30" y="655" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">Phasors: 5</text>
+  <text x="30" y="670" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">Analogs: 2</text>
+  <text x="30" y="685" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">Digitals: 1</text>
+
+  <text x="30" y="710" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#333">Nominal Freq: 60 Hz</text>
+
+  <!-- Panel 4: Data Visualization (Right - 75%) -->
+  <rect x="310" y="355" width="880" height="420" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="1" rx="4"/>
+  <text x="650" y="380" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4A90E2">Configured frame rate: 30 frames/second</text>
+
+  <!-- Frequency Graph -->
+  <rect x="320" y="395" width="860" height="150" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1"/>
+  <text x="330" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Frequency Monitor (Hz)</text>
+
+  <!-- Y-axis labels -->
+  <text x="330" y="425" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#666">59.9732</text>
+  <text x="330" y="455" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#666">59.9626</text>
+  <text x="330" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#666">59.9520</text>
+
+  <!-- Frequency waveform -->
+  <path d="M 400 470 Q 450 440 500 470 T 600 470 T 700 470 T 800 470 T 900 470 T 1000 470" stroke="#2C7BE5" stroke-width="2" fill="none"/>
+
+  <!-- Phasor Angles Graph -->
+  <rect x="320" y="555" width="860" height="180" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1"/>
+  <text x="330" y="570" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Phasor Angles (Degrees)</text>
+
+  <!-- Y-axis labels -->
+  <text x="330" y="590" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#666">180</text>
+  <text x="330" y="630" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#666">0</text>
+  <text x="330" y="670" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#666">-180</text>
+
+  <!-- Phasor lines -->
+  <line x1="380" y1="600" x2="1150" y2="600" stroke="#5CB85C" stroke-width="3"/>
+  <line x1="380" y1="660" x2="1150" y2="660" stroke="#D9534F" stroke-width="3"/>
+
+  <!-- Legend -->
+  <rect x="1000" y="585" width="160" height="80" fill="#FFFFFF" stroke="#CCC" stroke-width="1" rx="4"/>
+  <line x1="1010" y1="600" x2="1030" y2="600" stroke="#5CB85C" stroke-width="2"/>
+  <text x="1035" y="605" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#333">500 kV Bus 1</text>
+  <line x1="1010" y1="620" x2="1030" y2="620" stroke="#D9534F" stroke-width="2"/>
+  <text x="1035" y="625" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#333">500 kV Bus 2</text>
+
+  <!-- Tabs -->
+  <rect x="320" y="745" width="100" height="30" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2"/>
+  <text x="345" y="765" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#333">Graph</text>
+  <rect x="420" y="745" width="100" height="30" fill="#F9F9F9" stroke="#CCC" stroke-width="1"/>
+  <text x="435" y="765" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Settings</text>
+
+  <!-- Panel 5: Real-time Frame Detail -->
+  <rect x="10" y="785" width="1180" height="90" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="1" rx="4"/>
+  <rect x="10" y="785" width="1180" height="25" fill="#E8F4F8" rx="4"/>
+  <text x="20" y="802" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#333">Real-time Frame Detail</text>
+  <text x="1170" y="802" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">▼</text>
+
+  <!-- Frame Info (Left) -->
+  <text x="20" y="825" font-family="Consolas, monospace" font-size="9" fill="#333">Type: DataFrame</text>
+  <text x="20" y="840" font-family="Consolas, monospace" font-size="9" fill="#333">Time: 2022-10-11 21:26:21.300</text>
+  <text x="20" y="855" font-family="Consolas, monospace" font-size="9" fill="#333">Freq: 59.9630 Hz</text>
+  <text x="20" y="870" font-family="Consolas, monospace" font-size="9" fill="#333">Angle: -73.5167°</text>
+
+  <!-- Hex Data (Right) -->
+  <rect x="650" y="815" width="530" height="55" fill="#F5F5F5" stroke="#CCC" stroke-width="1" rx="3"/>
+  <text x="660" y="830" font-family="Consolas, monospace" font-size="9" fill="#000">AA 01 00 44 00 BB 63 45 DF 7D 00 4C CC CD</text>
+  <text x="660" y="843" font-family="Consolas, monospace" font-size="9" fill="#000">80 00 48 92 4C 3B BF A4 3C ED 48 91 D0 B5</text>
+  <text x="660" y="856" font-family="Consolas, monospace" font-size="9" fill="#000">BF A4 2D C7 43 5F A9 64 3F D9 08 07 43 F5</text>
+
+  <!-- Status Bar -->
+  <rect x="0" y="875" width="1200" height="25" fill="#E8F4F8"/>
+  <text x="10" y="892" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666">Total frames: 2298  |  Frames/sec: 30.1986  |  Total bytes: 156488  |  Bit rate: 0.0157 mbps  |  Queued buffers: 0</text>
+</svg>

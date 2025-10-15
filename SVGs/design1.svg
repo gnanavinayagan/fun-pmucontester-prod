@@ -1,0 +1,195 @@
+<svg width="1200" height="1000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="1000" fill="#f0f0f0"/>
+
+  <!-- Title Bar -->
+  <rect width="1200" height="40" fill="#4a90e2"/>
+  <circle cx="20" cy="20" r="8" fill="#5cb85c"/>
+  <text x="40" y="25" font-family="Arial, sans-serif" font-size="14" fill="white">PMU Connection Tester - C:\Program Files\PMU Connection Tester\openPDCTestStream.PmuConnection</text>
+
+  <!-- Menu Bar -->
+  <rect y="40" width="1200" height="25" fill="#e0e0e0"/>
+  <text x="10" y="57" font-family="Arial, sans-serif" font-size="12" fill="#333">File</text>
+  <text x="60" y="57" font-family="Arial, sans-serif" font-size="12" fill="#333">Help</text>
+
+  <!-- Connection Parameters Panel -->
+  <rect x="10" y="75" width="480" height="230" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333">🌐 Connection Parameters</text>
+
+  <!-- Tabs -->
+  <rect x="20" y="105" width="50" height="25" fill="#e8f4f8" stroke="#4a90e2" stroke-width="1"/>
+  <text x="32" y="122" font-family="Arial, sans-serif" font-size="11" fill="#333">Tcp</text>
+  <rect x="70" y="105" width="50" height="25" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="80" y="122" font-family="Arial, sans-serif" font-size="11" fill="#666">Udp</text>
+  <rect x="120" y="105" width="50" height="25" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="127" y="122" font-family="Arial, sans-serif" font-size="11" fill="#666">Serial</text>
+  <rect x="170" y="105" width="50" height="25" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="182" y="122" font-family="Arial, sans-serif" font-size="11" fill="#666">File</text>
+
+  <!-- TCP Configuration -->
+  <text x="30" y="155" font-family="Arial, sans-serif" font-size="11" fill="#333">Local Port:</text>
+  <rect x="100" y="142" width="60" height="20" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="118" y="156" font-family="Arial, sans-serif" font-size="11" fill="#333">8800</text>
+
+  <text x="30" y="180" font-family="Arial, sans-serif" font-size="11" fill="#4a90e2" text-decoration="underline">Network Interface</text>
+  <text x="30" y="200" font-family="Arial, sans-serif" font-size="11" fill="#4a90e2" text-decoration="underline">Receive From</text>
+
+  <text x="250" y="155" font-family="Arial, sans-serif" font-size="11" fill="#333">Host IP:</text>
+  <rect x="305" y="142" width="100" height="20" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="315" y="156" font-family="Arial, sans-serif" font-size="11" fill="#333">127.0.0.1</text>
+
+  <text x="210" y="180" font-family="Arial, sans-serif" font-size="11" fill="#333">Remote Port:</text>
+  <rect x="295" y="167" width="60" height="20" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="313" y="181" font-family="Arial, sans-serif" font-size="11" fill="#333">5000</text>
+
+  <rect x="210" y="193" width="15" height="15" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="230" y="205" font-family="Arial, sans-serif" font-size="10" fill="#333">Enable Multicast / Remote Udp</text>
+
+  <rect x="360" y="167" width="80" height="35" fill="#e0e0e0" stroke="#999" stroke-width="1"/>
+  <text x="370" y="181" font-family="Arial, sans-serif" font-size="9" fill="#333">Multicast</text>
+  <text x="375" y="195" font-family="Arial, sans-serif" font-size="9" fill="#333">Source</text>
+
+  <!-- Protocol Panel -->
+  <rect x="505" y="75" width="685" height="230" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="515" y="95" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333">Protocol</text>
+
+  <text x="515" y="120" font-family="Arial, sans-serif" font-size="10" fill="#666">Default System IP Stack: IPv6</text>
+
+  <rect x="515" y="130" width="450" height="25" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="525" y="147" font-family="Arial, sans-serif" font-size="11" fill="#333">IEEE C37.118.2-2011</text>
+
+  <text x="515" y="180" font-family="Arial, sans-serif" font-size="11" fill="#333">Device ID Code:</text>
+  <rect x="620" y="167" width="60" height="20" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="640" y="181" font-family="Arial, sans-serif" font-size="11" fill="#333">235</text>
+
+  <text x="515" y="205" font-family="Arial, sans-serif" font-size="11" fill="#333">Command:</text>
+  <rect x="515" y="215" width="200" height="25" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="525" y="232" font-family="Arial, sans-serif" font-size="11" fill="#333">Disable Real-time Data</text>
+
+  <rect x="730" y="215" width="60" height="25" fill="#e0e0e0" stroke="#999" stroke-width="1"/>
+  <text x="745" y="232" font-family="Arial, sans-serif" font-size="11" fill="#333">Send</text>
+
+  <rect x="1000" y="130" width="100" height="30" fill="#f0f0f0" stroke="#999" stroke-width="1"/>
+  <text x="1020" y="150" font-family="Arial, sans-serif" font-size="11" fill="#333">Disconnect</text>
+  <text x="1005" y="168" font-family="Arial, sans-serif" font-size="9" fill="#666">Version 4.7.1</text>
+
+  <text x="980" y="195" font-family="Arial, sans-serif" font-size="9" fill="#4a90e2" text-decoration="underline">Configure Alternate</text>
+  <text x="980" y="208" font-family="Arial, sans-serif" font-size="9" fill="#4a90e2" text-decoration="underline">Command Channel</text>
+
+  <rect x="1000" y="225" width="120" height="25" fill="#5cb85c" stroke="#4cae4c" stroke-width="1"/>
+  <text x="1030" y="242" font-family="Arial, sans-serif" font-size="11" fill="white" font-weight="bold">Defined</text>
+
+  <!-- PMU Panel -->
+  <rect x="10" y="315" width="290" height="280" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="20" y="335" font-family="Arial, sans-serif" font-size="11" fill="#333">PMU:</text>
+  <text x="70" y="335" font-family="Arial, sans-serif" font-size="11" fill="#333">ID Code: 2</text>
+  <rect x="25" y="345" width="220" height="25" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="35" y="362" font-family="Arial, sans-serif" font-size="11" fill="#333">SHELBY</text>
+
+  <text x="20" y="390" font-family="Arial, sans-serif" font-size="11" fill="#333">Phasor:</text>
+  <rect x="25" y="395" width="220" height="25" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="35" y="412" font-family="Arial, sans-serif" font-size="11" fill="#333">V: 500 kV Bus 1</text>
+
+  <text x="20" y="440" font-family="Arial, sans-serif" font-size="11" fill="#333">Phasors: 5</text>
+  <text x="150" y="440" font-family="Arial, sans-serif" font-size="11" fill="#333">Nominal</text>
+  <text x="20" y="458" font-family="Arial, sans-serif" font-size="11" fill="#333">Analogs: 0</text>
+  <text x="150" y="458" font-family="Arial, sans-serif" font-size="11" fill="#333">Frequency:</text>
+  <text x="20" y="476" font-family="Arial, sans-serif" font-size="11" fill="#333">Digitals: 1</text>
+  <text x="170" y="476" font-family="Arial, sans-serif" font-size="11" fill="#333">60 Hz</text>
+
+  <rect x="15" y="505" width="270" height="80" fill="#f8f8f8" stroke="#ccc" stroke-width="1"/>
+  <text x="25" y="525" font-family="Arial, sans-serif" font-size="11" fill="#333">Power:</text>
+  <text x="100" y="525" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#d9534f">-66.1256 MW</text>
+
+  <text x="25" y="555" font-family="Arial, sans-serif" font-size="11" fill="#333">Vars:</text>
+  <text x="100" y="555" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#d9534f">-10.8699 MVars</text>
+
+  <!-- Graph Panel -->
+  <rect x="315" y="315" width="875" height="400" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="500" y="340" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#4a90e2">Configured frame rate: 30 frames/second</text>
+
+  <!-- Frequency Graph -->
+  <rect x="330" y="355" width="840" height="130" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="335" y="368" font-family="monospace" font-size="10" fill="#333">59.9732</text>
+  <text x="335" y="393" font-family="monospace" font-size="10" fill="#333">59.9679</text>
+  <text x="335" y="418" font-family="monospace" font-size="10" fill="#333">59.9626</text>
+  <text x="335" y="443" font-family="monospace" font-size="10" fill="#333">59.9573</text>
+  <text x="335" y="468" font-family="monospace" font-size="10" fill="#333">59.9520</text>
+
+  <!-- Frequency Line -->
+  <polyline points="400,410 450,405 500,398 550,402 600,408 650,395 700,380 750,370 800,395 850,405 900,420 950,400 1000,395 1050,408 1100,418 1150,425"
+            fill="none" stroke="#4a90e2" stroke-width="2"/>
+
+  <!-- Angle Graph -->
+  <rect x="330" y="500" width="840" height="180" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="335" y="520" font-family="monospace" font-size="10" fill="#333">180</text>
+  <text x="335" y="560" font-family="monospace" font-size="10" fill="#333">90</text>
+  <text x="335" y="600" font-family="monospace" font-size="10" fill="#333">0</text>
+  <text x="335" y="640" font-family="monospace" font-size="10" fill="#333">-90</text>
+  <text x="335" y="670" font-family="monospace" font-size="10" fill="#333">-180</text>
+
+  <!-- Phasor Lines -->
+  <line x1="400" y1="560" x2="1150" y2="560" stroke="#5cb85c" stroke-width="2"/>
+  <line x1="400" y1="638" x2="1150" y2="640" stroke="#d9534f" stroke-width="2"/>
+
+  <!-- Legend -->
+  <rect x="960" y="515" width="150" height="90" fill="white" stroke="#999" stroke-width="1"/>
+  <line x1="970" y1="530" x2="995" y2="530" stroke="#5cb85c" stroke-width="2"/>
+  <text x="1000" y="534" font-family="Arial, sans-serif" font-size="9" fill="#333">500 kV Bus 1</text>
+  <line x1="970" y1="545" x2="995" y2="545" stroke="#d9534f" stroke-width="2"/>
+  <text x="1000" y="549" font-family="Arial, sans-serif" font-size="9" fill="#333">500 kV Bus 2</text>
+  <line x1="970" y1="560" x2="995" y2="560" stroke="#5bc0de" stroke-width="2"/>
+  <text x="1000" y="564" font-family="Arial, sans-serif" font-size="9" fill="#333">Cordova</text>
+  <line x1="970" y1="575" x2="995" y2="575" stroke="#00bcd4" stroke-width="2"/>
+  <text x="1000" y="579" font-family="Arial, sans-serif" font-size="9" fill="#333">Dell</text>
+  <line x1="970" y1="590" x2="995" y2="590" stroke="#9c27b0" stroke-width="2"/>
+  <text x="1000" y="594" font-family="Arial, sans-serif" font-size="9" fill="#333">Lagoon Creek</text>
+
+  <!-- Tab Bar -->
+  <rect x="320" y="688" width="60" height="25" fill="#e8f4f8" stroke="#4a90e2" stroke-width="1"/>
+  <text x="335" y="705" font-family="Arial, sans-serif" font-size="10" fill="#333">Graph</text>
+  <rect x="380" y="688" width="70" height="25" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="388" y="705" font-family="Arial, sans-serif" font-size="10" fill="#666">Settings</text>
+  <rect x="450" y="688" width="80" height="25" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="456" y="705" font-family="Arial, sans-serif" font-size="10" fill="#666">Messages</text>
+  <rect x="530" y="688" width="110" height="25" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="536" y="705" font-family="Arial, sans-serif" font-size="10" fill="#666">Protocol Specific</text>
+
+  <!-- Frame Detail Panel -->
+  <rect x="10" y="725" width="1180" height="265" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="20" y="745" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333">⚙️ Real-time Frame Detail</text>
+
+  <text x="25" y="770" font-family="Arial, sans-serif" font-size="11" fill="#333">Frame Type:</text>
+  <text x="110" y="770" font-family="Arial, sans-serif" font-size="11" fill="#333">DataFrame</text>
+
+  <text x="25" y="795" font-family="Arial, sans-serif" font-size="11" fill="#333">Time:</text>
+  <text x="110" y="795" font-family="Arial, sans-serif" font-size="11" fill="#333">2022-10-11 21:26:21.300</text>
+
+  <text x="25" y="820" font-family="Arial, sans-serif" font-size="11" fill="#333">Frequency:</text>
+  <text x="110" y="820" font-family="Arial, sans-serif" font-size="11" fill="#333">59.9630 Hz</text>
+
+  <text x="25" y="845" font-family="Arial, sans-serif" font-size="11" fill="#333">Angle:</text>
+  <text x="110" y="845" font-family="Arial, sans-serif" font-size="11" fill="#333">-73.516747961621°</text>
+
+  <text x="25" y="870" font-family="Arial, sans-serif" font-size="11" fill="#333">Magnitude:</text>
+  <text x="110" y="870" font-family="Arial, sans-serif" font-size="11" fill="#333">299.6178 (518.9533) kV</text>
+
+  <text x="25" y="895" font-family="Arial, sans-serif" font-size="11" fill="#333">Display:</text>
+  <rect x="110" y="882" width="120" height="20" fill="white" stroke="#999" stroke-width="1"/>
+  <text x="120" y="896" font-family="Arial, sans-serif" font-size="11" fill="#333">Hexadecimal</text>
+
+  <!-- Hex Data -->
+  <rect x="330" y="760" width="850" height="80" fill="#f5f5f5" stroke="#ddd" stroke-width="1"/>
+  <text x="340" y="778" font-family="Courier New, monospace" font-size="10" fill="#333">AA 01 00 44 00 BB 63 45 DF 7D 00 4C CC CD 80 00 48 92 4C 3B BF A4</text>
+  <text x="340" y="795" font-family="Courier New, monospace" font-size="10" fill="#333">3C ED 48 91 D0 B5 BF A4 2D C7 43 5F A9 64 3F D9 08 07 43 F5 F3 83</text>
+  <text x="340" y="812" font-family="Courier New, monospace" font-size="10" fill="#333">3C ED 88 88 DF C0 00 FF C0 00 00 42 6F DA 1D BB 19 99 9A 00 00</text>
+  <text x="340" y="829" font-family="Courier New, monospace" font-size="10" fill="#333">D9 34</text>
+
+  <!-- Statistics Bar -->
+  <rect x="10" y="955" width="1180" height="35" fill="#e8f4f8" stroke="#4a90e2" stroke-width="1"/>
+  <text x="20" y="975" font-family="Arial, sans-serif" font-size="11" fill="#333">Total frames: 2298</text>
+  <text x="180" y="975" font-family="Arial, sans-serif" font-size="11" fill="#333">Frames/sec: 30.1986</text>
+  <text x="360" y="975" font-family="Arial, sans-serif" font-size="11" fill="#333">Total bytes: 156488</text>
+  <text x="530" y="975" font-family="Arial, sans-serif" font-size="11" fill="#333">Bit rate (mbps): 0.0157</text>
+  <text x="730" y="975" font-family="Arial, sans-serif" font-size="11" fill="#333">Queued buffers: 0</text>
+</svg>

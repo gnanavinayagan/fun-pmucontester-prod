@@ -1,0 +1,72 @@
+<svg width="900" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="600" fill="url(#bgGradient)"/>
+
+  <!-- Main Card -->
+  <rect x="150" y="100" width="600" height="400" fill="url(#cardGradient)" stroke="#3b82f6" stroke-width="2" rx="12"/>
+
+  <!-- Header Section -->
+  <rect x="150" y="100" width="600" height="60" fill="#1e40af" rx="12"/>
+  <rect x="150" y="140" width="600" height="20" fill="#1e40af"/>
+
+  <text x="450" y="135" font-family="monospace" font-size="18" font-weight="bold" fill="#60a5fa" text-anchor="middle">
+    👋 Welcome to PMU Tester! Let's get you set up
+  </text>
+
+  <!-- Border line -->
+  <line x1="150" y1="160" x2="750" y2="160" stroke="#3b82f6" stroke-width="2"/>
+
+  <!-- Content Area -->
+  <text x="180" y="210" font-family="monospace" font-size="16" font-weight="bold" fill="#60a5fa">
+    🤖 Hey there! I'm PMU Tester Setup Assistant.
+  </text>
+
+  <text x="210" y="250" font-family="monospace" font-size="14" fill="#94a3b8">
+    Before we connect to your PMU, let me configure
+  </text>
+  <text x="210" y="275" font-family="monospace" font-size="14" fill="#94a3b8">
+    your connection settings so everything works
+  </text>
+  <text x="210" y="300" font-family="monospace" font-size="14" fill="#94a3b8">
+    smoothly.
+  </text>
+
+  <text x="210" y="340" font-family="monospace" font-size="14" fill="#94a3b8">
+    What's the IP address of your PMU device?
+  </text>
+
+  <!-- Input Box -->
+  <rect x="180" y="360" width="540" height="50" fill="#0f172a" stroke="#475569" stroke-width="2" rx="8"/>
+  <text x="200" y="391" font-family="monospace" font-size="14" fill="#64748b">
+    💭 [Type IP address, e.g., 192.168.1.100]
+  </text>
+
+  <!-- Footer hint -->
+  <text x="210" y="450" font-family="monospace" font-size="12" fill="#64748b" font-style="italic">
+    Press Enter to continue →
+  </text>
+
+  <!-- Decorative corner elements -->
+  <circle cx="165" cy="115" r="5" fill="#3b82f6" filter="url(#glow)"/>
+  <circle cx="735" cy="115" r="5" fill="#3b82f6" filter="url(#glow)"/>
+  <circle cx="165" cy="485" r="5" fill="#3b82f6" filter="url(#glow)"/>
+  <circle cx="735" cy="485" r="5" fill="#3b82f6" filter="url(#glow)"/>
+</svg>

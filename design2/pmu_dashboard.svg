@@ -1,0 +1,154 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bgGradient)"/>
+
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1200" height="60" fill="#1e293b" stroke="#3b82f6" stroke-width="0 0 2 0"/>
+  <text x="30" y="38" font-family="monospace" font-size="20" font-weight="bold" fill="#60a5fa">
+    ⚡ PMU Connection Tester
+  </text>
+  <circle cx="1140" cy="30" r="10" fill="#22c55e"/>
+  <text x="1020" y="38" font-family="monospace" font-size="12" fill="#94a3b8">Connected: SHELBY</text>
+
+  <!-- Left Panel - PMU Status -->
+  <rect x="20" y="80" width="350" height="700" fill="url(#cardGradient)" stroke="#3b82f6" stroke-width="2" rx="8"/>
+  <rect x="20" y="80" width="350" height="45" fill="#1e40af" rx="8"/>
+  <rect x="20" y="107" width="350" height="18" fill="#1e40af"/>
+  <text x="195" y="108" font-family="monospace" font-size="14" font-weight="bold" fill="#60a5fa" text-anchor="middle">
+    📊 PMU Status &amp; Config
+  </text>
+  <line x1="20" y1="125" x2="370" y2="125" stroke="#3b82f6" stroke-width="2"/>
+
+  <!-- PMU Info -->
+  <text x="40" y="160" font-family="monospace" font-size="12" fill="#94a3b8">PMU Name:</text>
+  <text x="150" y="160" font-family="monospace" font-size="12" font-weight="bold" fill="#e2e8f0">SHELBY</text>
+
+  <text x="40" y="185" font-family="monospace" font-size="12" fill="#94a3b8">PMU ID:</text>
+  <text x="150" y="185" font-family="monospace" font-size="12" font-weight="bold" fill="#e2e8f0">2</text>
+
+  <line x1="40" y1="200" x2="350" y2="200" stroke="#475569" stroke-width="1"/>
+
+  <!-- STAT Fields -->
+  <text x="40" y="225" font-family="monospace" font-size="12" fill="#94a3b8">Data Valid:</text>
+  <text x="200" y="225" font-family="monospace" font-size="12" font-weight="bold" fill="#22c55e">✓</text>
+
+  <text x="40" y="250" font-family="monospace" font-size="12" fill="#94a3b8">PMU Sync:</text>
+  <text x="200" y="250" font-family="monospace" font-size="12" font-weight="bold" fill="#22c55e">✓</text>
+
+  <text x="40" y="275" font-family="monospace" font-size="12" fill="#94a3b8">PMU Error:</text>
+  <text x="200" y="275" font-family="monospace" font-size="12" font-weight="bold" fill="#ef4444">✗</text>
+
+  <text x="40" y="300" font-family="monospace" font-size="12" fill="#94a3b8">Time Quality:</text>
+  <text x="200" y="300" font-family="monospace" font-size="12" font-weight="bold" fill="#22c55e">Good</text>
+
+  <line x1="40" y1="320" x2="350" y2="320" stroke="#475569" stroke-width="1"/>
+
+  <!-- Config Count -->
+  <text x="40" y="345" font-family="monospace" font-size="12" fill="#94a3b8">Phasors:</text>
+  <text x="200" y="345" font-family="monospace" font-size="12" font-weight="bold" fill="#e2e8f0">5</text>
+
+  <text x="40" y="370" font-family="monospace" font-size="12" fill="#94a3b8">Analogs:</text>
+  <text x="200" y="370" font-family="monospace" font-size="12" font-weight="bold" fill="#e2e8f0">2</text>
+
+  <text x="40" y="395" font-family="monospace" font-size="12" fill="#94a3b8">Digitals:</text>
+  <text x="200" y="395" font-family="monospace" font-size="12" font-weight="bold" fill="#e2e8f0">1</text>
+
+  <line x1="40" y1="415" x2="350" y2="415" stroke="#475569" stroke-width="1"/>
+
+  <!-- Frequency -->
+  <text x="40" y="440" font-family="monospace" font-size="12" fill="#94a3b8">Nominal Freq:</text>
+  <text x="200" y="440" font-family="monospace" font-size="12" font-weight="bold" fill="#e2e8f0">60 Hz</text>
+
+  <!-- Phasor Selection -->
+  <text x="40" y="480" font-family="monospace" font-size="12" font-weight="bold" fill="#60a5fa">
+    Select Phasor:
+  </text>
+  <rect x="40" y="495" width="310" height="35" fill="#0f172a" stroke="#475569" stroke-width="2" rx="6"/>
+  <text x="55" y="518" font-family="monospace" font-size="11" fill="#e2e8f0">V: 500 kV Bus 1 (Voltage)</text>
+  <polygon points="340,513 330,508 330,518" fill="#64748b"/>
+
+  <!-- Right Panel - Visualization -->
+  <rect x="390" y="80" width="790" height="700" fill="url(#cardGradient)" stroke="#3b82f6" stroke-width="2" rx="8"/>
+  <rect x="390" y="80" width="790" height="45" fill="#1e40af" rx="8"/>
+  <rect x="390" y="107" width="790" height="18" fill="#1e40af"/>
+  <text x="785" y="108" font-family="monospace" font-size="14" font-weight="bold" fill="#60a5fa" text-anchor="middle">
+    📈 Real-time Data Visualization
+  </text>
+  <line x1="390" y1="125" x2="1180" y2="125" stroke="#3b82f6" stroke-width="2"/>
+
+  <!-- Frame Rate -->
+  <text x="785" y="155" font-family="monospace" font-size="12" fill="#94a3b8" text-anchor="middle">
+    Frame Rate: 30 frames/second
+  </text>
+
+  <!-- Frequency Graph -->
+  <rect x="410" y="175" width="750" height="230" fill="#0f172a" stroke="#475569" stroke-width="1" rx="4"/>
+  <text x="430" y="195" font-family="monospace" font-size="11" fill="#64748b">59.9732 Hz</text>
+  <text x="430" y="235" font-family="monospace" font-size="11" fill="#64748b">59.9679 Hz</text>
+  <text x="430" y="275" font-family="monospace" font-size="11" fill="#64748b">59.9626 Hz</text>
+  <text x="430" y="315" font-family="monospace" font-size="11" fill="#64748b">59.9573 Hz</text>
+  <text x="430" y="355" font-family="monospace" font-size="11" fill="#64748b">59.9520 Hz</text>
+
+  <!-- Grid lines -->
+  <line x1="500" y1="190" x2="1150" y2="190" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="230" x2="1150" y2="230" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="270" x2="1150" y2="270" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="310" x2="1150" y2="310" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="350" x2="1150" y2="350" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Frequency waveform -->
+  <polyline points="510,280 550,277 590,273 630,275 670,279 710,272 750,260 790,253 830,267 870,275 910,285 950,273 990,270 1030,277 1070,282 1110,286 1140,283"
+            fill="none" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Phasor Graph -->
+  <rect x="410" y="425" width="750" height="230" fill="#0f172a" stroke="#475569" stroke-width="1" rx="4"/>
+  <text x="430" y="445" font-family="monospace" font-size="11" fill="#64748b">180°</text>
+  <text x="430" y="495" font-family="monospace" font-size="11" fill="#64748b">90°</text>
+  <text x="430" y="545" font-family="monospace" font-size="11" fill="#64748b">0°</text>
+  <text x="430" y="595" font-family="monospace" font-size="11" fill="#64748b">-90°</text>
+  <text x="430" y="645" font-family="monospace" font-size="11" fill="#64748b">-180°</text>
+
+  <!-- Grid lines -->
+  <line x1="500" y1="440" x2="1150" y2="440" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="490" x2="1150" y2="490" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="540" x2="1150" y2="540" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="590" x2="1150" y2="590" stroke="#1e293b" stroke-width="1"/>
+  <line x1="500" y1="640" x2="1150" y2="640" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Phasor lines -->
+  <line x1="510" y1="490" x2="1140" y2="490" stroke="#22c55e" stroke-width="3"/>
+  <line x1="510" y1="588" x2="1140" y2="590" stroke="#ef4444" stroke-width="3"/>
+
+  <!-- Legend -->
+  <rect x="980" y="445" width="160" height="70" fill="#1e293b" stroke="#475569" stroke-width="1" rx="4"/>
+  <line x1="990" y1="465" x2="1020" y2="465" stroke="#22c55e" stroke-width="3"/>
+  <text x="1030" y="470" font-family="monospace" font-size="10" fill="#e2e8f0">500 kV Bus 1</text>
+  <line x1="990" y1="490" x2="1020" y2="490" stroke="#ef4444" stroke-width="3"/>
+  <text x="1030" y="495" font-family="monospace" font-size="10" fill="#e2e8f0">500 kV Bus 2</text>
+
+  <!-- Status Bar -->
+  <rect x="410" y="675" width="750" height="90" fill="#1e293b" stroke="#475569" stroke-width="1" rx="4"/>
+
+  <text x="430" y="700" font-family="monospace" font-size="11" fill="#94a3b8">Total frames:</text>
+  <text x="580" y="700" font-family="monospace" font-size="11" font-weight="bold" fill="#60a5fa">2298</text>
+
+  <text x="700" y="700" font-family="monospace" font-size="11" fill="#94a3b8">Frames/sec:</text>
+  <text x="840" y="700" font-family="monospace" font-size="11" font-weight="bold" fill="#60a5fa">30.19</text>
+
+  <text x="430" y="730" font-family="monospace" font-size="11" fill="#94a3b8">Total bytes:</text>
+  <text x="580" y="730" font-family="monospace" font-size="11" font-weight="bold" fill="#60a5fa">156488</text>
+
+  <text x="700" y="730" font-family="monospace" font-size="11" fill="#94a3b8">Bit rate:</text>
+  <text x="840" y="730" font-family="monospace" font-size="11" font-weight="bold" fill="#60a5fa">0.0157 Mbps</text>
+</svg>

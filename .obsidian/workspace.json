@@ -1,0 +1,271 @@
+{
+  "main": {
+    "id": "385eebc29eadc67b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a6c5af47d5dce0e4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "809024601597ab9c",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "design2 copy/pmu_connection_setup.svg"
+              },
+              "icon": "lucide-image",
+              "title": "pmu_connection_setup"
+            }
+          },
+          {
+            "id": "18132e5e90dd2b0d",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "SVGs/pmu_visualizer_mockup.svg"
+              },
+              "icon": "lucide-image",
+              "title": "pmu_visualizer_mockup"
+            }
+          },
+          {
+            "id": "133f2c49497e5f6a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "mockup-pmucon/all-mockups.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "all-mockups"
+            }
+          },
+          {
+            "id": "05039e8a16a9ed35",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "mockup-pmucon/pmu-tester-diagram.svg"
+              },
+              "icon": "lucide-image",
+              "title": "pmu-tester-diagram"
+            }
+          },
+          {
+            "id": "8d4d38b2dfe07db1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "gap_analysis_prompt.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "gap_analysis_prompt"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e6a2f8720a6a871c",
+    "type": "split",
+    "children": [
+      {
+        "id": "b6da95e5539ed386",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0009a356077110db",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e388122057598ee2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c666058a06bc7c9d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e82bfd3a9035c64f",
+    "type": "split",
+    "children": [
+      {
+        "id": "b0e09b76c1e4b044",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "841b222bc61672aa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
+            }
+          },
+          {
+            "id": "2dc5966c9e8abae3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from README"
+            }
+          },
+          {
+            "id": "fa1a9cef72b8a4cc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "adfa60d8038e9de9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "05039e8a16a9ed35",
+  "lastOpenFiles": [
+    "mockup-pmucon/all-mockups.md",
+    "SVGs/pmu_visualizer_mockup.svg",
+    "design2 copy/pmu_connection_setup.svg",
+    "gap_analysis_prompt.md",
+    "mockup-pmucon/pmu-tester-diagram.svg",
+    "design2 copy/pmu_dashboard.svg",
+    "design2 copy/pmu_welcome.svg",
+    "design2 copy/README.md",
+    "design4 copy/04-data-visualization.md",
+    "design4 copy/02-protocol-configuration.md",
+    "design4 copy/00-overall-layout.md",
+    "SVGs/design5.svg",
+    "mockups/playback_mode.md",
+    "mockups/realtime_mode.md",
+    "SVGs/design3.svg",
+    "SVGs/design2.svg",
+    "SVGs/design4.svg",
+    "SVGs/design1.svg",
+    "mockup-pmucon/06-status-bar.md",
+    "Untitled 1.md",
+    "design4/00-overall-layout.md",
+    "mockup-pmucon/05-realtime-frame-detail.md",
+    "mockup-pmucon/04-data-visualization.md",
+    "mockup-pmucon/03-pmu-configuration.md",
+    "mockup-pmucon/02-protocol-configuration.md",
+    "mockup-pmucon/01-connection-parameters.md",
+    "mockup-pmucon/00-panel-names-layout.md",
+    "mockup-pmucon/00-overall-layout.md",
+    "mockup-pmucon",
+    "design4/00-overall-layout.md.tmp.72442.1759924040065",
+    "design4/04-data-visualization.md",
+    "design4 copy/06-status-bar.md",
+    "design4 copy/05-realtime-frame-detail.md",
+    "design4 copy/03-pmu-configuration.md",
+    "design4 copy/01-connection-parameters.md",
+    "design4 copy/00-panel-names-layout.md",
+    "design4 copy",
+    "design4/05-realtime-frame-detail.md",
+    "design4/06-status-bar.md.tmp.72442.1759922815619",
+    "design4/05-realtime-frame-detail.md.tmp.72442.1759922814213",
+    "design4/04-data-visualization.md.tmp.72442.1759922813025",
+    "design4/06-status-bar.md.tmp.72442.1759922273902",
+    "design4/05-realtime-frame-detail.md.tmp.72442.1759922273443",
+    "design4/04-data-visualization.md.tmp.72442.1759922273139",
+    "design4/02-protocol-configuration.md.tmp.72442.1759922272590"
+  ]
+}

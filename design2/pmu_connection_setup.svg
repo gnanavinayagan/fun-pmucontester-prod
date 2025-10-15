@@ -1,0 +1,74 @@
+<svg width="900" height="700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="700" fill="url(#bgGradient)"/>
+
+  <!-- Main Card -->
+  <rect x="100" y="80" width="700" height="540" fill="url(#cardGradient)" stroke="#3b82f6" stroke-width="2" rx="12"/>
+
+  <!-- Header -->
+  <rect x="100" y="80" width="700" height="60" fill="#1e40af" rx="12"/>
+  <rect x="100" y="120" width="700" height="20" fill="#1e40af"/>
+  <text x="450" y="115" font-family="monospace" font-size="18" font-weight="bold" fill="#60a5fa" text-anchor="middle">
+    ⚡ PMU Connection Configuration
+  </text>
+  <line x1="100" y1="140" x2="800" y2="140" stroke="#3b82f6" stroke-width="2"/>
+
+  <!-- Connection Type -->
+  <text x="130" y="180" font-family="monospace" font-size="14" font-weight="bold" fill="#60a5fa">
+    📡 Connection Type:
+  </text>
+
+  <!-- TCP Option -->
+  <rect x="150" y="200" width="280" height="50" fill="#1e293b" stroke="#3b82f6" stroke-width="2" rx="8"/>
+  <circle cx="170" cy="225" r="8" fill="#3b82f6"/>
+  <text x="195" y="230" font-family="monospace" font-size="14" fill="#e2e8f0">TCP</text>
+
+  <!-- UDP Option -->
+  <rect x="470" y="200" width="280" height="50" fill="#0f172a" stroke="#475569" stroke-width="2" rx="8"/>
+  <circle cx="490" cy="225" r="8" fill="transparent" stroke="#475569" stroke-width="2"/>
+  <text x="515" y="230" font-family="monospace" font-size="14" fill="#64748b">UDP</text>
+
+  <!-- Host IP -->
+  <text x="130" y="290" font-family="monospace" font-size="14" font-weight="bold" fill="#60a5fa">
+    🌐 Host IP (PMU):
+  </text>
+  <rect x="150" y="305" width="600" height="45" fill="#0f172a" stroke="#475569" stroke-width="2" rx="8"/>
+  <text x="170" y="333" font-family="monospace" font-size="14" fill="#e2e8f0">127.0.0.1</text>
+
+  <!-- Port -->
+  <text x="130" y="380" font-family="monospace" font-size="14" font-weight="bold" fill="#60a5fa">
+    🔌 Remote Port (PMU):
+  </text>
+  <rect x="150" y="395" width="250" height="45" fill="#0f172a" stroke="#475569" stroke-width="2" rx="8"/>
+  <text x="170" y="423" font-family="monospace" font-size="14" fill="#e2e8f0">5000</text>
+
+  <!-- Protocol -->
+  <text x="130" y="470" font-family="monospace" font-size="14" font-weight="bold" fill="#60a5fa">
+    📋 Protocol:
+  </text>
+  <rect x="150" y="485" width="600" height="45" fill="#0f172a" stroke="#475569" stroke-width="2" rx="8"/>
+  <text x="170" y="513" font-family="monospace" font-size="14" fill="#e2e8f0">IEEE C37.118.2-2011 (Synchrophasor)</text>
+  <polygon points="740,508 730,503 730,513" fill="#64748b"/>
+
+  <!-- Action Buttons -->
+  <rect x="500" y="560" width="120" height="40" fill="#3b82f6" stroke="#2563eb" stroke-width="2" rx="8"/>
+  <text x="560" y="585" font-family="monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Connect</text>
+
+  <rect x="640" y="560" width="120" height="40" fill="#0f172a" stroke="#475569" stroke-width="2" rx="8"/>
+  <text x="700" y="585" font-family="monospace" font-size="14" fill="#94a3b8" text-anchor="middle">Cancel</text>
+
+  <!-- Status indicator -->
+  <circle cx="130" cy="580" r="6" fill="#ef4444"/>
+  <text x="145" y="585" font-family="monospace" font-size="12" fill="#94a3b8">Disconnected</text>
+</svg>
